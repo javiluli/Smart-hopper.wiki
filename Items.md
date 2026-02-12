@@ -93,14 +93,14 @@ Este objeto actua como un hopper de minecraft vanilla, con la caracteristica de 
 - **Ingredientes**: Raw Grid (x1), cofre (x4), lingote de hierro (x5)
 - **Resultado**: Smart hopper (x1)
 
-<p> <img src="https://github.com/javiluli/Smart-hopper/blob/master/public/assets/images/smart_hopper_recipe%232.png?raw=true" alt="Smart hopper recipe" width="350"/> </p>
+<p> <img src="https://github.com/javiluli/Smart-hopper/blob/master/public/assets/images/smart_hopper_recipe%231.png?raw=true" alt="Smart hopper recipe" width="350"/> </p>
 
 ---
 
 - **Ingredientes**: Raw Grid (x1), Tolva (x1)
 - **Resultado**: Smart hopper (x1)
 
-<p> <img src="https://github.com/javiluli/Smart-hopper/blob/master/public/assets/images/smart_hopper_recipe%231.png?raw=true" alt="Smart hopper recipe" width="350"/> </p>
+<p> <img src="https://github.com/javiluli/Smart-hopper/blob/master/public/assets/images/smart_hopper_recipe%232.png?raw=true" alt="Smart hopper recipe" width="350"/> </p>
 
 🔍 Datos Técnicos
 
